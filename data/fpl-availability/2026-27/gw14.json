@@ -2,7 +2,7 @@
   "season": "2026/27",
   "gameweek": 14,
   "deadline": "2026-12-05T11:00:00Z",
-  "recordedAt": "2026-12-04T19:06:15.154Z",
+  "recordedAt": "2026-12-05T10:45:05.145Z",
   "pool": 677,
   "players": [
     {"code":17761,"element":229,"status":"s","chanceNextRound":0,"chanceThisRound":0,"news":"Suspended until 13 Dec","newsAdded":"2026-11-23T21:00:06.268052Z"},
@@ -401,7 +401,7 @@
     {"code":616221,"element":511,"status":"u","chanceNextRound":0,"chanceThisRound":0,"news":"Has joined FC Porto on loan for the rest of the season","newsAdded":"2026-09-01T13:24:26.858636Z"},
     {"code":620109,"element":152,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-08-24T18:30:07.421239Z"},
     {"code":620487,"element":63,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-08-06T10:00:10.456051Z"},
-    {"code":622758,"element":561,"status":"i","chanceNextRound":0,"chanceThisRound":0,"news":"Unspecified injury - Unknown return date","newsAdded":"2026-12-01T14:30:05.580941Z"},
+    {"code":622758,"element":561,"status":"i","chanceNextRound":0,"chanceThisRound":0,"news":"Thigh injury - Unknown return date","newsAdded":"2026-12-01T14:30:05.580941Z"},
     {"code":626751,"element":632,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-09-09T10:00:08.919489Z"},
     {"code":629397,"element":192,"status":"u","chanceNextRound":0,"chanceThisRound":0,"news":"Has joined Oxford United on loan for the rest of the season","newsAdded":"2026-08-29T00:35:59.998520Z"},
     {"code":631000,"element":637,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-10-17T17:00:08.108262Z"},
