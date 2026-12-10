@@ -2,7 +2,7 @@
   "season": "2026/27",
   "gameweek": 15,
   "deadline": "2026-12-12T13:30:00Z",
-  "recordedAt": "2026-12-09T21:04:33.635Z",
+  "recordedAt": "2026-12-10T09:41:13.638Z",
   "pool": 679,
   "players": [
     {"code":17761,"element":229,"status":"a","chanceNextRound":100,"chanceThisRound":0,"news":"","newsAdded":"2026-11-23T21:00:06.268052Z"},
@@ -21,7 +21,7 @@
     {"code":91651,"element":406,"status":"d","chanceNextRound":75,"chanceThisRound":100,"news":"Unspecified injury - 75% chance of playing","newsAdded":"2026-12-05T21:30:05.970410Z"},
     {"code":93605,"element":541,"status":"s","chanceNextRound":0,"chanceThisRound":0,"news":"Suspended until 20 Dec","newsAdded":"2026-11-29T15:30:06.231871Z"},
     {"code":95658,"element":418,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-12-05T19:00:06.023910Z"},
-    {"code":97032,"element":356,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-09T18:00:09.325472Z"},
+    {"code":97032,"element":356,"status":"d","chanceNextRound":75,"chanceThisRound":100,"news":"Knee injury - 75% chance of playing","newsAdded":"2026-12-10T07:00:06.082425Z"},
     {"code":98980,"element":28,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-10-17T13:30:08.724000Z"},
     {"code":101188,"element":30,"status":"u","chanceNextRound":0,"chanceThisRound":0,"news":"Has joined Paris Saint-Germain permanently","newsAdded":"2026-08-10T14:03:30.089007Z"},
     {"code":101282,"element":289,"status":"a","chanceNextRound":100,"chanceThisRound":75,"news":"","newsAdded":"2026-12-04T18:30:05.945586Z"},
