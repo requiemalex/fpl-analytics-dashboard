@@ -2,7 +2,7 @@
   "season": "2026/27",
   "gameweek": 16,
   "deadline": "2026-12-19T11:00:00Z",
-  "recordedAt": "2026-12-16T01:15:06.702Z",
+  "recordedAt": "2026-12-16T21:46:18.381Z",
   "pool": 683,
   "players": [
     {"code":17761,"element":229,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-23T21:00:06.268052Z"},
@@ -160,7 +160,7 @@
     {"code":235826,"element":348,"status":"u","chanceNextRound":0,"chanceThisRound":0,"news":"Has joined West Ham United on loan for the rest of the season","newsAdded":"2026-08-19T13:56:14.666726Z"},
     {"code":241117,"element":310,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-07-29T18:00:10.305484Z"},
     {"code":241293,"element":186,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-19T19:00:05.701445Z"},
-    {"code":242313,"element":207,"status":"d","chanceNextRound":75,"chanceThisRound":100,"news":"Unspecified injury - 75% chance of playing","newsAdded":"2026-12-13T21:00:06.471328Z"},
+    {"code":242313,"element":207,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-12-13T21:00:06.471328Z"},
     {"code":242880,"element":146,"status":"u","chanceNextRound":0,"chanceThisRound":0,"news":"Has joined Napoli on loan for the rest of the season","newsAdded":"2026-08-25T14:03:47.079414Z"},
     {"code":243016,"element":372,"status":"a","chanceNextRound":100,"chanceThisRound":0,"news":"","newsAdded":"2026-12-05T14:00:06.577452Z"},
     {"code":243298,"element":367,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-22T16:30:05.520808Z"},
