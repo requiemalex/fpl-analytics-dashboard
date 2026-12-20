@@ -2,8 +2,8 @@
   "season": "2026/27",
   "gameweek": 17,
   "deadline": "2026-12-26T11:00:00Z",
-  "recordedAt": "2026-12-20T18:25:23.099Z",
-  "pool": 683,
+  "recordedAt": "2026-12-20T22:25:53.787Z",
+  "pool": 686,
   "players": [
     {"code":17761,"element":229,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-23T21:00:06.268052Z"},
     {"code":21205,"element":414,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-08-15T16:00:07.854151Z"},
@@ -434,6 +434,7 @@
     {"code":638411,"element":612,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-26T21:00:06.487816Z"},
     {"code":647681,"element":363,"status":"i","chanceNextRound":0,"chanceThisRound":0,"news":"Knee injury - Expected back 30 Dec","newsAdded":"2026-07-23T12:01:23.596909Z"},
     {"code":649208,"element":410,"status":"u","chanceNextRound":0,"chanceThisRound":0,"news":"Has joined Swansea City on loan for the rest of the season","newsAdded":"2026-09-02T16:02:01.136760Z"},
+    {"code":651426,"element":203,"status":"d","chanceNextRound":75,"chanceThisRound":null,"news":"Illness - 75% chance of playing","newsAdded":"2026-12-20T20:00:06.296055Z"},
     {"code":653481,"element":52,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-09-19T11:30:09.355376Z"},
     {"code":660392,"element":225,"status":"u","chanceNextRound":0,"chanceThisRound":0,"news":"has returned to Getafe CF","newsAdded":"2026-07-23T12:18:56.275922Z"},
     {"code":661888,"element":575,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-19T19:00:05.972580Z"},
