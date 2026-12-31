@@ -2,7 +2,7 @@
   "season": "2026/27",
   "gameweek": 19,
   "deadline": "2027-01-01T18:30:00Z",
-  "recordedAt": "2026-12-31T02:45:05.456Z",
+  "recordedAt": "2026-12-31T10:59:26.974Z",
   "pool": 695,
   "players": [
     {"code":17761,"element":229,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-23T21:00:06.268052Z"},
@@ -237,7 +237,7 @@
     {"code":451340,"element":121,"status":"i","chanceNextRound":0,"chanceThisRound":0,"news":"Hamstring injury - Unknown return date","newsAdded":"2026-07-24T18:30:10.661894Z"},
     {"code":451490,"element":119,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-11-22T16:00:06.170652Z"},
     {"code":455084,"element":305,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-12-20T15:00:06.505920Z"},
-    {"code":456512,"element":483,"status":"d","chanceNextRound":75,"chanceThisRound":100,"news":"Thigh injury - 75% chance of playing","newsAdded":"2026-12-30T20:00:07.158787Z"},
+    {"code":456512,"element":483,"status":"d","chanceNextRound":25,"chanceThisRound":100,"news":"Thigh injury - 25% chance of playing","newsAdded":"2026-12-30T20:00:07.158787Z"},
     {"code":458249,"element":440,"status":"a","chanceNextRound":100,"chanceThisRound":75,"news":"","newsAdded":"2026-12-29T16:30:06.259275Z"},
     {"code":460028,"element":149,"status":"a","chanceNextRound":100,"chanceThisRound":100,"news":"","newsAdded":"2026-12-21T21:00:06.900717Z"},
     {"code":460842,"element":512,"status":"d","chanceNextRound":75,"chanceThisRound":100,"news":"Knee injury - 75% chance of playing","newsAdded":"2026-12-29T19:00:06.755876Z"},
